@@ -1,0 +1,6 @@
+{
+  "name": "CartoCraft",
+  "description": "Una plataforma interactiva de cartografía RPG que permite forjar mapas de fantasía, enlazar subniveles de juego, simular atenuación lumínica y desatar climas dinámicos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
